@@ -1,5 +1,6 @@
 capital = 322
-primary_culture = scandinavian
+primary_culture = swedish
+culture = finnish
 religion = protestant
 government = hms_government
 plurality = 25.0

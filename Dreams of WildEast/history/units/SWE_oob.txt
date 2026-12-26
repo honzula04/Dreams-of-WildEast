@@ -1,0 +1,110 @@
+leader = {
+	name = "Lars Lund"
+	type = land
+	date = 1836.1.1
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+leader = {
+	name = "Olaf Grunwald"
+	type = land
+	date = 1836.1.1
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+leader = {
+	name = "Erik Blom"
+	type = sea
+	date = 1836.1.1
+	personality = defence_1.1
+	background = attack_1.1
+}
+
+army = {
+	name = "Army of Sweden"
+	location = 322
+	regiment = {
+		name = "1. Infanteridivision"
+		type = infantry
+		home = 322
+	}
+	regiment = {
+		name = "2. Infanteridivision"
+		type = infantry
+		home = 322
+	}
+	regiment = {
+		name = "3. Infanteridivision"
+		type = infantry
+		home = 322
+	}
+	regiment = {
+		name = "4. Infanteridivision"
+		type = infantry
+		home = 330
+	}
+	regiment = {
+		name = "5. Infanteridivision"
+		type = infantry
+		home = 317
+	}
+	regiment = {
+		name = "1. Artilleridivision"
+		type = artillery
+		home = 325
+	}
+}
+
+army = {
+	name = "Army of Finland"
+	location = 343
+	regiment = {
+		name = "6. Infanteridivision"
+		type = infantry
+		home = 343
+	}
+	regiment = {
+		name = "1. Kavalleridivision"
+		type = hussar
+		home = 343
+	}
+}
+
+navy = {
+	name = "Home Fleet"
+	location = 322
+	ship = {
+		name = "Gustav den Store"
+		type = manowar
+	}
+	ship = {
+		name = "Manligheten"
+		type = manowar
+	}
+	ship = {
+		name = "Packa"
+		type = frigate
+	}
+	ship = {
+		name = "Jarramas"
+		type = frigate
+	}
+	ship = {
+		name = "Camilla"
+		type = frigate
+	}
+	ship = {
+		name = "Af Chapman"
+		type = frigate
+	}
+	ship = {
+		name = "1st Transport Flotilla"
+		type = clipper_transport
+	}
+	ship = {
+		name = "2nd Transport Flotilla"
+		type = clipper_transport
+	}
+}

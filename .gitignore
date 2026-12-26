@@ -1,0 +1,10 @@
+# Backup and temporary files stay off GitHub. Files already tracked are not affected.
+backup/
+*.bak
+*.7z
+*.zip
+*.rar
+*.tmp
+*~
+Thumbs.db
+desktop.ini
