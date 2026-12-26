@@ -2,11 +2,12 @@ capital = 633
 primary_culture = slovak
 culture = slovak
 religion = catholic
-government = hms_government
-plurality = 20.0
+government = absolute_monarchy
+plurality = 10.0
 nationalvalue = nv_order
-literacy = 0.45
+literacy = 0.37
 civilized = yes
+schools = army_tech_school
 
 
 # Political reforms
@@ -38,7 +39,7 @@ border_policy = open_borders
 
 set_country_flag = catholic_country
 
-ruling_party = AAA_conservative_5
+ruling_party = SLV_monarchy_leadership
 upper_house = {
 	fascist = 0
 	liberal = 25

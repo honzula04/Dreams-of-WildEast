@@ -1352,15 +1352,6 @@ free_peoples = {
 				FROM = { tag = POL }
 			}
 			AND = {
-				any_owned_province = {
-					OR = {
-						region = AUS_641
-						region = AUS_623
-					}
-				}
-				FROM = { tag = HUN }
-			}
-			AND = {
 				any_owned_province = { region = AUS_771 }
 				FROM = { tag = CRO }
 			}

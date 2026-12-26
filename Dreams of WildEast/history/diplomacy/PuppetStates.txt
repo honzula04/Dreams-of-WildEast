@@ -51,12 +51,12 @@ vassal = {
 	end_date = 1836.1.2
 }
 
-# Japanese Protectorate of Ainu
+# Ainu, subject of the Ezo Republic
 vassal = {
-	first = JAP
+	first = EZR
 	second = AIN
-	start_date = 1827.11.9
-	end_date = 1836.1.2
+	start_date = 1830.1.1
+	end_date = 1949.1.1
 }
 
 vassal = {
@@ -82,18 +82,27 @@ vassal = {
 	end_date = 1836.1.2
 }
 
-#Greek Vassal State
+# Venice, satellite of Bohemia
 vassal = {
-	first = VEN
-	second = GRE
-	start_date = 1835.12.30
-	end_date = 1836.1.2
+	first = BOH
+	second = VEN
+	start_date = 1830.1.1
+	end_date = 1949.1.1
 }
 
-#Slovak Substate
-substate = {
-	first = HUN
-	second = SLV
-	start_date = 1835.1.1
-	end_date = 1836.1.2
+# Bavaria (Upper German March), under Bohemia
+vassal = {
+	first = BOH
+	second = BAV
+	start_date = 1830.1.1
+	end_date = 1949.1.1
 }
+
+# Shanghai Seifu, protectorate of the Toyotomi Shogunate
+vassal = {
+	first = TYS
+	second = SHS
+	start_date = 1830.1.1
+	end_date = 1949.1.1
+}
+

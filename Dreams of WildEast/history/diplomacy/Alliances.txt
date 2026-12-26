@@ -56,12 +56,6 @@ alliance=
 		start_date="1773.1.1"
 	}
 	
-alliance=
-	{
-		first="HUN"
-		second="PLC"
-		start_date="1773.1.1"
-	}
 
 alliance=
 	{
@@ -137,11 +131,6 @@ alliance=
 		start_date="1773.1.1"
 	}
 
-	alliance = 	{
-		first="HUN"
-		second="WAL"
-		start_date="1773.1.1"
-	}    
 
 	alliance = 	{
 		first="MCK"
