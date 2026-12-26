@@ -2,7 +2,7 @@
 
 #========================= H E A D E R =========================
 
-capital = 1616
+capital = 1465
 primary_culture = mongol
 religion = taiping
 government = absolute_monarchy

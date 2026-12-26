@@ -1,4 +1,4 @@
-capital = 1792
+capital = 1880
 primary_culture = mande
 culture = kru
 culture = wolof

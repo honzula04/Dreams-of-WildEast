@@ -1,4 +1,4 @@
-capital = 2108
+capital = 2071
 primary_culture = sotho
 culture = shona
 culture = nguni

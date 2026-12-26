@@ -1,4 +1,4 @@
-capital = 1288
+capital = 1290
 primary_culture = sindi
 religion = sunni
 government = feudal_monarchy

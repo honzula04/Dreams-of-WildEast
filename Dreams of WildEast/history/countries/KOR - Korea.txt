@@ -1,4 +1,4 @@
-capital = 1624
+capital = 1619
 primary_culture = korean
 religion = mahayana
 government = absolute_monarchy

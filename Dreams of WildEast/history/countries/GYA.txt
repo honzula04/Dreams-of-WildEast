@@ -2,7 +2,7 @@
 
 #========================= H E A D E R =========================
 
-capital = 2247
+capital = 2240
 primary_culture = dutch
 religion = protestant
 government = democracy

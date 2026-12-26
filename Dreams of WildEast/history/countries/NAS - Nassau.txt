@@ -1,4 +1,4 @@
-capital = 2560
+capital = 565
 primary_culture = rheinish
 culture = north_german
 religion = protestant

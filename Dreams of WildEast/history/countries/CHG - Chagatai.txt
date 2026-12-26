@@ -1,4 +1,4 @@
-capital = 1600
+capital = 1198
 primary_culture = oirat
 culture = mongol
 culture = uzbek

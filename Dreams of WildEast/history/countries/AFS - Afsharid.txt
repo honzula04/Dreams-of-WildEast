@@ -1,4 +1,4 @@
-capital = 1204
+capital = 1206
 primary_culture = turkmen
 culture = persian
 religion = sunni

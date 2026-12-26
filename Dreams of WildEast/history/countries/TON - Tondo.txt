@@ -1,4 +1,4 @@
-capital = 1460
+capital = 2565
 primary_culture = filipino
 religion = mahayana
 government = absolute_monarchy

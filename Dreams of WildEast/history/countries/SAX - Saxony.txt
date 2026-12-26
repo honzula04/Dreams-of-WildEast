@@ -1,4 +1,4 @@
-capital = 558
+capital = 559
 primary_culture = north_german
 culture = czech
 religion = protestant

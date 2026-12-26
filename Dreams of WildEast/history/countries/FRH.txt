@@ -2,7 +2,7 @@
 
 #========================= H E A D E R =========================
 
-capital = 387
+capital = 575
 culture = french
 primary_culture = rheinish
 religion = catholic

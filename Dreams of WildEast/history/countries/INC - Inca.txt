@@ -1,4 +1,4 @@
-capital = 2313
+capital = 2302
 primary_culture = quechua
 culture = aimara
 culture = patagonian

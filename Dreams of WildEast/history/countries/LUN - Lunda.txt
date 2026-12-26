@@ -1,4 +1,4 @@
-capital = 1988
+capital = 2010
 primary_culture = south_forest_bantu
 religion = animist
 government = absolute_monarchy
